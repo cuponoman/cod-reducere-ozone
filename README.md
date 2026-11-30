@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Cuvinte cheie: [voucher Ozone](https://cuponoman.ro/magazin/ozone), [cupon Ozone](https://cuponoman.ro/magazin/ozone), [cod promotional Ozone](https://cuponoman.ro/magazin/ozone), [cod reducere Ozone](https://cuponoman.ro/magazin/ozone) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cod promotional, cod reducere, voucher, [cupon Ozone](https://cuponoman.ro/magazin/ozone) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
